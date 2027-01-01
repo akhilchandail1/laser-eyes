@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Laser Eyes</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <main id="intro">
+      <h1>Laser Eyes</h1>
+      <p>Relax your face to begin. Then focus hard for a few seconds, without blinking.</p>
+      <button id="start" type="button">Turn on camera</button>
+      <p id="status" role="status"></p>
+    </main>
+    <p id="hint" hidden></p>
+    <pre id="debug" hidden></pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
