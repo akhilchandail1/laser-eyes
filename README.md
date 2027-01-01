@@ -1,4 +1,4 @@
-# Laser Eyes
+# Laser Eyes - Become homelander
 
 Glare at your webcam and fire lasers from your eyes. Aim them at a cup, a chair or the TV and it cracks, glows and explodes.
 
